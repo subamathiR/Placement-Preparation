@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume Resources</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Poppins, Arial;
+  background: linear-gradient(135deg, #00f260, #0575e6, #7f00ff);
+
+
+}
+
+header{
+  background:#fff;
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+.logo{
+  font-size:26px;
+  font-weight:700;
+  color:#4f46e5;
+}
+
+nav a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+nav a:hover{color:#4f46e5}
+
+
+.container{
+  max-width:1100px;
+  margin:60px auto;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:28px;
+}
+
+.card{
+  background:white;
+  padding:28px;
+  border-radius:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,.12);
+  cursor:pointer;
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 25px 50px rgba(0,0,0,.18);
+}
+
+.icon{
+  font-size:45px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin:5px 0;
+  color:#4f46e5;
+}
+
+.card p{
+  color:#555;
+  font-size:14px;
+}
+
+.open{
+  margin-top:18px;
+  display:inline-block;
+  padding:11px 20px;
+  background:#4f46e5;
+  color:white;
+  border-radius:12px;
+  font-size:14px;
+}
+.open:hover{background:#4338ca}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PlacementPrep</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aptitude.html">Aptitude</a>
+    <a href="gd.html">Group Discussion</a>
+    <a href="resume.html">Resume</a>
+    <a href="mock.html">Mock Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>📄 Resume Resources</h1>
+
+  <div class="grid">
+
+    <div class="card" onclick="openSite('https://www.canva.com/resumes/templates/')">
+      <div class="icon"></div>
+      <h3>Canva Resume Templates</h3>
+      <p>Beautiful and customizable resume templates for all industries.</p>
+      <div class="open">Visit Canva</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://novoresume.com/resume-builder')">
+      <div class="icon"></div>
+      <h3>NovoResume</h3>
+      <p>Step-by-step resume builder with modern templates.</p>
+      <div class="open">Visit NovoResume</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://zety.com/resume-builder')">
+      <div class="icon"></div>
+      <h3>Zety Resume Builder</h3>
+      <p>Professional resumes with expert suggestions and tips.</p>
+      <div class="open">Visit Zety</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://resumegenius.com/resume-builder')">
+      <div class="icon"></div>
+      <h3>ResumeGenius</h3>
+      <p>Quick resume creation with easy-to-use templates.</p>
+      <div class="open">Visit ResumeGenius</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://www.kickresume.com/en/templates/resume/')">
+      <div class="icon"></div>
+      <h3>Kickresume</h3>
+      <p>AI-powered resume builder with career-focused templates.</p>
+      <div class="open">Visit Kickresume</div>
+    </div>
+
+    <!-- Additional Resource -->
+    <div class="card" onclick="openSite('https://www.jobscan.co/resume-builder')">
+      <h3>Jobscan Resume Builder</h3>
+      <p>Optimize your resume for ATS and recruiter-friendly formatting.</p>
+      <div class="open">Visit Jobscan</div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function openSite(url){
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>

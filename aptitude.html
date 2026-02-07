@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aptitude Practice Websites</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Poppins, Arial;
+  background: linear-gradient(135deg, #f093fb, #f5576c, #4facfe);
+
+}
+
+header{
+  background:#fff;
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+.logo{
+  font-size:26px;
+  font-weight:700;
+  color:#4f46e5;
+}
+
+nav a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+nav a:hover{color:#4f46e5}
+
+.container{
+  max-width:1100px;
+  margin:60px auto;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 15px 35px rgba(0,0,0,.1);
+  cursor:pointer;
+  transition:transform .3s, box-shadow .3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.card h3{
+  margin-top:0;
+  color:#4f46e5;
+}
+
+.card p{
+  color:#555;
+  font-size:14px;
+}
+
+.open{
+  margin-top:15px;
+  display:inline-block;
+  padding:10px 18px;
+  background:#4f46e5;
+  color:white;
+  border-radius:10px;
+  font-size:14px;
+  text-decoration:none;
+}
+.open:hover{background:#4338ca}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PlacementPrep</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aptitude.html">Aptitude</a>
+    <a href="gd.html">Group Discussion</a>
+    <a href="resume.html">Resume</a>
+    <a href="mock.html">Mock Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>🧠 Aptitude Practice Websites</h1>
+
+  <div class="grid">
+
+    <div class="card" onclick="openSite('https://www.indiabix.com/aptitude/questions-and-answers/')">
+      <h3>IndiaBix</h3>
+      <p>Most popular site for aptitude, verbal & logical reasoning.</p>
+      <div class="open">Visit IndiaBix</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://www.geeksforgeeks.org/aptitude-questions-and-answers/')">
+      <h3>GeeksforGeeks</h3>
+      <p>Aptitude questions with explanations and coding prep.</p>
+      <div class="open">Visit GFG</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://prepinsta.com/aptitude/')">
+      <h3>PrepInsta</h3>
+      <p>Company-wise aptitude and placement preparation.</p>
+      <div class="open">Visit PrepInsta</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://testbook.com/aptitude')">
+      <h3>Testbook</h3>
+      <p>Practice aptitude tests for banking & placements.</p>
+      <div class="open">Visit Testbook</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://www.learntheta.com/aptitude-questions/')">
+      <h3>Learntheta</h3>
+      <p>Aptitude questions & solutions for practice and placement prep.</p>
+      <div class="open">Visit Learntheta</div>
+    </div>
+
+    <div class="card" onclick="openSite('https://www.smartkeeda.com/quantitative-aptitude')">
+      <h3>Smartkeeda</h3>
+      <p>Quantitative aptitude practice with explanations.</p>
+      <div class="open">Visit Smartkeeda</div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function openSite(url){
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
